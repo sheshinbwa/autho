@@ -1,4 +1,4 @@
-# Authorizify
+# Autho
 
 A React & Nodejs-based fullstack authentication system with database integeration designed for secure user management and authentication flows.
 
@@ -13,11 +13,10 @@ A React & Nodejs-based fullstack authentication system with database integeratio
 
 ## Skills Learned
 
-- **React Core**: Leveraged functional components and React Hooks (`useState`, `useEffect`, `useContext`, `useNavigate`, `useParams`).
-- **Global State**: Developed a custom `AuthContext` to manage user sessions and authentication status globally.
-- **Advanced Routing**: Configured complex routing patterns using `react-router` v7, including dynamic routes with parameters for verification and password reset workflows.
-- **HTTP Client Configuration**: Configured `axios` to ensure secure transmission of cookies and tokens for backend interaction.
-- **UI Consistency**: Applied modular CSS to create a professional and unified interface.
+- **Backend api integration**
+- **API Routing**
+- **Sending of email with nodemailer**
+- **User verification and authentication by email**
 
 ## Setup & Running
 
