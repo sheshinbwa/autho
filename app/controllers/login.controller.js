@@ -33,8 +33,8 @@ const  loginController = async (req,res) =>{
         const token = await jwt.sign(payload,JWT_SECRET)
 
         res.cookie("token",token,{
-            sameSite:"lax",
-            secure:false,
+            sameSite:"strict",
+            secure:true,
             httpOnly:true
         })
 

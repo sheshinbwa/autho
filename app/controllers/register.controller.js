@@ -71,8 +71,8 @@ const registerController = async  (req, res)=>{
             await accountEmailVerificationSender(firstName,email,verificationId)
 
             res.cookie("token",jwtToken,{
-                secure:false,
-                sameSite:"lax",
+                secure:true,
+                sameSite:"strict",
                 httpOnly:true
             })
 
